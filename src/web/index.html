@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>门诊患者就诊指引</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 患者定位区域 -->
+    <div class="locator-section">
+      <h1>门诊患者就诊指引</h1>
+      <div class="locator-box">
+        <label for="patientIdInput">请输入挂号ID或扫码：</label>
+        <input type="text" id="patientIdInput" placeholder="输入挂号ID（如：1, 2, 3...）" />
+        <button id="searchBtn" class="btn-primary">查询指引</button>
+      </div>
+      <div id="errorMsg" class="error-msg hidden"></div>
+    </div>
+
+    <!-- 指引卡片区域 -->
+    <div id="guideCard" class="guide-card hidden">
+      <!-- 患者信息头部 -->
+      <div class="patient-header">
+        <div class="patient-info">
+          <span class="patient-name" id="patientName">张*</span>
+          <span class="patient-dept" id="patientDept">内科</span>
+        </div>
+        <div class="total-wait" id="totalWait">总预计等候：<strong>--</strong> 分钟</div>
+      </div>
+
+      <!-- 当前步骤高亮 -->
+      <div id="currentStep" class="step-card current-step">
+        <div class="step-badge">当前</div>
+        <div class="step-content">
+          <div class="step-destination" id="currentDestination">内科门诊</div>
+          <div class="step-floor" id="currentFloor">2楼</div>
+          <div class="step-instruction" id="currentInstruction">请到2楼内科门诊等候就诊</div>
+          <div class="step-wait" id="currentWait">预计等待 <strong>--</strong> 分钟</div>
+        </div>
+      </div>
+
+      <!-- 倒计时显示 -->
+      <div id="countdownWidget" class="countdown-widget hidden">
+        <div class="countdown-label">还需等待</div>
+        <div class="countdown-time" id="countdownTime">--:--</div>
+        <div class="countdown-unit">分钟</div>
+      </div>
+
+      <!-- 下一步指引 -->
+      <div id="nextStep" class="step-card next-step hidden">
+        <div class="step-badge">下一步</div>
+        <div class="step-content">
+          <div class="step-destination" id="nextDestination">--</div>
+          <div class="step-floor" id="nextFloor">--</div>
+          <div class="step-instruction" id="nextInstruction">--</div>
+          <div class="step-wait" id="nextWait">--</div>
+        </div>
+      </div>
+
+      <!-- 所有步骤列表 -->
+      <div class="all-steps-section">
+        <h3>就诊步骤</h3>
+        <div id="allStepsList" class="steps-list">
+          <!-- 动态生成步骤列表 -->
+        </div>
+      </div>
+
+      <!-- 操作按钮 -->
+      <div class="action-buttons">
+        <button id="refreshBtn" class="btn-secondary">刷新数据</button>
+        <button id="prevStepBtn" class="btn-secondary" disabled>上一步</button>
+        <button id="nextStepBtn" class="btn-secondary" disabled>下一步</button>
+      </div>
+    </div>
+
+    <!-- 加载状态 -->
+    <div id="loadingSpinner" class="loading-spinner hidden">
+      <div class="spinner"></div>
+      <span>加载中...</span>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+{
+  "layouts": {
+    "内科": {
+      "floor": "2楼",
+      "windows": ["A201", "A202", "A203", "A204"],
+      "exam_rooms": [],
+      "description": "内科门诊"
+    },
+    "外科": {
+      "floor": "2楼",
+      "windows": ["A205", "A206", "A207"],
+      "exam_rooms": [],
+      "description": "外科门诊"
+    },
+    "儿科": {
+      "floor": "3楼",
+      "windows": ["B301", "B302", "B303"],
+      "exam_rooms": [],
+      "description": "儿科门诊"
+    },
+    "妇产科": {
+      "floor": "3楼",
+      "windows": ["B304", "B305"],
+      "exam_rooms": ["产检室1", "产检室2"],
+      "description": "妇产科门诊"
+    },
+    "骨科": {
+      "floor": "2楼",
+      "windows": ["A208", "A209"],
+      "exam_rooms": ["骨科检查室"],
+      "description": "骨科门诊"
+    },
+    "眼科": {
+      "floor": "4楼",
+      "windows": ["C401", "C402"],
+      "exam_rooms": ["视力检查室", "眼底检查室"],
+      "description": "眼科门诊"
+    },
+    "口腔科": {
+      "floor": "4楼",
+      "windows": ["C403", "C404"],
+      "exam_rooms": ["口腔检查室"],
+      "description": "口腔科门诊"
+    },
+    "皮肤科": {
+      "floor": "2楼",
+      "windows": ["A210", "A211"],
+      "exam_rooms": [],
+      "description": "皮肤科门诊"
+    },
+    "神经科": {
+      "floor": "2楼",
+      "windows": ["A212", "A213"],
+      "exam_rooms": ["神经科检查室"],
+      "description": "神经科门诊"
+    },
+    "心内科": {
+      "floor": "2楼",
+      "windows": ["A214", "A215"],
+      "exam_rooms": ["心电图室"],
+      "description": "心内科门诊"
+    },
+    "急诊科": {
+      "floor": "1楼",
+      "windows": ["E101", "E102", "E103"],
+      "exam_rooms": ["抢救室", "急诊手术室"],
+      "description": "急诊科"
+    },
+    "检验科": {
+      "floor": "3楼",
+      "windows": ["抽血室1", "抽血室2", "抽血室3"],
+      "exam_rooms": [],
+      "description": "检验科（抽血/验血）"
+    },
+    "影像科": {
+      "floor": "1楼",
+      "windows": ["X光室1", "X光室2", "CT室1", "CT室2", "MRI室"],
+      "exam_rooms": [],
+      "description": "影像科（X光/CT/MRI）"
+    },
+    "超声科": {
+      "floor": "3楼",
+      "windows": ["B超室1", "B超室2", "B超室3"],
+      "exam_rooms": [],
+      "description": "超声科（B超）"
+    },
+    "心电图": {
+      "floor": "2楼",
+      "windows": ["心电图室1", "心电图室2"],
+      "exam_rooms": [],
+      "description": "心电图检查室"
+    },
+    "药房": {
+      "floor": "1楼",
+      "windows": ["西药房1号", "西药房2号", "中药房"],
+      "exam_rooms": [],
+      "description": "药房（取药）"
+    },
+    "收费处": {
+      "floor": "1楼",
+      "windows": ["收费窗口1", "收费窗口2", "收费窗口3", "收费窗口4"],
+      "exam_rooms": [],
+      "description": "收费处"
+    }
+  },
+  "exam_floors": {
+    "抽血": "3楼",
+    "心电图": "2楼",
+    "B超": "3楼",
+    "CT": "1楼",
+    "X光": "1楼",
+    "MRI": "1楼"
+  },
+  "default_floor": "2楼"
+}

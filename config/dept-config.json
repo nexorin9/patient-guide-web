@@ -1,0 +1,112 @@
+{
+  "departments": {
+    "内科": {
+      "avg_service_time": 8,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "外科": {
+      "avg_service_time": 12,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "儿科": {
+      "avg_service_time": 6,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "妇产科": {
+      "avg_service_time": 10,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "骨科": {
+      "avg_service_time": 15,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "眼科": {
+      "avg_service_time": 7,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "口腔科": {
+      "avg_service_time": 10,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "皮肤科": {
+      "avg_service_time": 5,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "神经科": {
+      "avg_service_time": 12,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "心内科": {
+      "avg_service_time": 10,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "急诊科": {
+      "avg_service_time": 20,
+      "open_hours": {
+        "morning": "00:00-23:59",
+        "afternoon": "00:00-23:59"
+      }
+    },
+    "检验科": {
+      "avg_service_time": 3,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "影像科": {
+      "avg_service_time": 15,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "超声科": {
+      "avg_service_time": 10,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    },
+    "心电图": {
+      "avg_service_time": 5,
+      "open_hours": {
+        "morning": "08:00-12:00",
+        "afternoon": "14:00-17:30"
+      }
+    }
+  },
+  "default_avg_service_time": 8,
+  "min_wait_time": 0,
+  "max_wait_time": 180
+}
